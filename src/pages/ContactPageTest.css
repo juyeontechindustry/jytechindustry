@@ -1,0 +1,104 @@
+.contact-section {
+  font-family: "Noto Sans KR", sans-serif;
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 40px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.contact-header h1 {
+  font-size: 32px;
+  color: #0c2d52;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.contact-header p {
+  color: #666;
+  font-size: 15px;
+}
+
+.policy-box {
+  background: #f7f7f7;
+  padding: 20px;
+  font-size: 14px;
+  color: #333;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.agree-box {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.agree-box input {
+  margin-right: 8px;
+}
+
+.agree-box span {
+  color: #d33131;
+  font-weight: 500;
+}
+
+label {
+  display: block;
+  margin-bottom: 18px;
+  font-weight: 600;
+  color: #0c2d52;
+  font-size: 15px;
+}
+
+label span {
+  color: #d33131;
+  margin-left: 4px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 6px;
+  border: 1px solid #dee1e6;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #0c2d52;
+}
+
+textarea {
+  resize: none;
+  height: 150px;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #0c2d52;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background: #104175;
+}

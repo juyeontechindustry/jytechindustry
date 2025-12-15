@@ -1,0 +1,37 @@
+.join-future-section {
+  background-color: #0C2D52; /* 짙은 남색 (로고 포인트 컬러 기반) */
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+  font-family: 'Noto Sans KR', sans-serif;
+}
+
+.join-future-content h2 {
+  font-size: 40px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+.join-future-content p {
+  font-size: 18px;
+  color: #d0d5dc;
+  margin-bottom: 40px;
+}
+
+.inquiry-btn {
+  background-color: #fff;
+  color: #0C2D52;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 40px;
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.inquiry-btn:hover {
+  background-color: #e6e8eb;
+  transform: translateY(-2px);
+}

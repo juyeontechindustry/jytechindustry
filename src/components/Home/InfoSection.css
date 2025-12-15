@@ -1,0 +1,46 @@
+.info-section {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  background: #0C2D52; /* 로고색 기반 다크 네이비 */
+  padding: 100px 80px;
+  font-family: "Noto Sans KR", sans-serif;
+  flex-wrap: wrap;
+}
+
+.info-card {
+  background: #ffffff;
+  color: #0C2D52;
+  width: 360px;
+  text-align: center;
+  border-radius: 8px;
+  padding: 50px 30px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 18px rgba(0, 0, 0, 0.15);
+}
+
+.info-card h3 {
+  font-size: 22px;
+  color: #0C2D52;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.info-card h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #B7D4E9; /* 금빛 포인트 */
+  margin-bottom: 20px;
+}
+
+.info-card p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}

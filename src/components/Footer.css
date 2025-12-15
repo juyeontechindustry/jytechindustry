@@ -1,0 +1,76 @@
+.footer {
+  background-color: #222;
+  color: #bbb;
+  padding: 40px 80px;
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 14px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* 왼쪽 영역 */
+.footer-left {
+  flex: 1;
+  min-width: 500px;
+}
+
+.footer-links {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #4A90E2;
+  text-decoration: none;
+  margin: 0 5px;
+  font-weight: 500;
+}
+
+.footer-links span {
+  color: #555;
+}
+
+.footer-info p {
+  margin: 6px 0;
+  color: #aaa;
+}
+
+.footer-info strong {
+  color: #4A90E2;
+  font-weight: 600;
+}
+
+/* 오른쪽 영역 */
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 250px;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .footer-left {
+    min-width: auto;
+  }
+
+  .footer-right {
+    align-items: flex-start;
+  }
+}

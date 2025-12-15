@@ -1,0 +1,276 @@
+/* 헤더 */
+.header {
+  position: relative;
+  top: 0;
+  width: 100%;
+  height: 82px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0);
+  color: #fff;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(200, 200, 200, 0.3);
+  transition: background 0.2s, color 0.2s, padding-bottom 0.2s;
+}
+
+
+/* 로고 */
+.header_logo {
+  position: absolute;
+  left: 30px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.header_logo img{
+  height: 50px;
+  width: 50px;
+  filter: brightness(0) invert(1);
+}
+
+/* 헤더 hover 시: 원래 색상으로 복귀 */
+.header:hover .header_logo img {
+  filter: none;
+}
+
+.header_logo a {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+}
+
+.header:hover .header_logo a {
+  color: rgba(12, 45, 82, 0.8);
+}
+
+/* 메뉴 */
+.header_menu {
+  list-style: none;
+  display: flex;
+  gap: 60px;
+  margin: 0;
+  padding: 0;
+}
+
+.header_item {
+  position: relative;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.header_item:hover {
+  color: #b5925e; /* 포커스 색상 (로고 톤) */
+}
+
+.header_link {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.3rem;
+  transition: color 0.3s;
+  position: relative;
+}
+
+/* 밑줄 효과: 가운데에서 양옆으로 퍼짐 */
+.header_link::after {
+  content: "";
+  position: absolute;
+  left: 50%;                /* 중앙 기준 */
+  bottom: -27px;            /* 텍스트 아래 위치 */
+  width: 100%;
+  height: 3px;
+  background: currentColor;
+  transform: translateX(-50%) scaleX(0);  /* 중앙 기준으로 축소 상태 */
+  transform-origin: center; /* 변형 기준점을 가운데로 설정 */
+  transition: transform 0.3s ease;
+}
+
+.header_link:hover::after {
+  transform: translateX(-50%) scaleX(1);  /* 중앙에서 양옆으로 확장 */
+}
+
+/* ▼ 하단 드롭다운 전체 영역 */
+.dropdown_container {
+  position: absolute;
+  top: 100%;      /* 헤더 바로 아래 */
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border-top: 1px solid #e5e5e5;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.06);
+  display: none;
+  justify-content: flex-start;
+  align-items: center;
+  transition: opacity 0.2s ease;
+  opacity: 0;
+}
+
+
+.dropdown_container.show {
+  display: flex;
+  opacity: 1;
+}
+
+
+/* ▼ 실제 드롭다운 메뉴 항목 */
+/* 회사소개 — 전체의 15% 지점 */
+.dropdown_intro {
+  display: flex;
+  gap: 20px;
+  padding: 15px 0;
+  list-style: none;
+  justify-content: flex-start;
+  padding-left: 710px/* 화면 크기에 따라 자동 조정 */
+}
+
+.dropdown_business {
+  display: flex;
+  gap: 20px;
+  padding: 15px 0;
+  list-style: none;
+  justify-content: flex-start;
+  padding-left: 850px/* 화면 크기에 따라 자동 조정 */
+}
+.dropdown_promotion {
+  display: flex;
+  gap: 20px;
+  padding: 15px 0;
+  list-style: none;
+  justify-content: flex-start;
+  padding-left: 950px/* 화면 크기에 따라 자동 조정 */
+}
+.dropdown_customer{
+  display: flex;
+  gap: 20px;
+  padding: 15px 0;
+  list-style: none;
+  justify-content: flex-start;
+  padding-left: 1120px/* 화면 크기에 따라 자동 조정 */
+}
+
+
+/* 메뉴 */
+.header_menu {
+  list-style: none;
+  display: flex;
+  gap: 60px;
+  margin: 0;
+  padding: 0;
+}
+
+/* 각 항목을 기준점으로 */
+.header_item {
+  position: relative; /* ✅ 드롭다운의 기준 */
+}
+
+.header_link {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.2rem;
+  position: relative;
+}
+
+
+.header_link:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+/* 드롭다운 */
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%; /* 부모 메뉴 바로 아래 */
+  left: 0;
+  background: #fff;
+  border-top: 1px solid #e5e5e5;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  list-style: none;
+  padding: 12px 20px;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 999;
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition: all 0.2s ease;
+}
+
+/* hover 시 표시 */
+.header_item:hover .dropdown {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* 드롭다운 링크 */
+.dropdown_link {
+  color: #333;
+  text-decoration: none;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.dropdown_link:hover {
+  color: #0C2D52;
+}
+
+/* 헤더 hover 시 색상 반전 */
+.header:hover {
+  background: #fff;
+  color: #000;
+}
+
+.header:hover .header_link,
+.header:hover .header_logo a {
+  color: #000;
+}
+
+
+
+/* 각 드롭다운 내부의 링크 묶음을 수평으로 나열 */
+.dropdown li {
+  font-size: 0.95rem;
+  color: #333;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+/* 드롭다운 링크 스타일 — 흰 배경일 때 글씨는 검정 */
+.dropdown_link {
+  display: inline-flex;
+  padding: 0px 10px;
+  color: #333; /* 기존 #222 → 조금 더 명확하게 */
+  text-decoration: none;
+  white-space: nowrap;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.dropdown_link:hover {
+  color: #21588C; /* hover 시 로고톤 색상 */
+}
+
+/* 헤더 전체에 마우스 올리면 드롭다운 전체가 보이도록 */
+.header:hover {
+  background: #fff;
+  color: #000;
+  z-index: 1000;
+  
+}
+
+.header:hover .header_link,
+.header:hover .header_logo a {
+  color: #000;
+}
+
+/* 헤더 hover 시 드롭다운을 한 번에 보이게 함 */
+.header:hover .dropdown {
+  display: flex;
+}

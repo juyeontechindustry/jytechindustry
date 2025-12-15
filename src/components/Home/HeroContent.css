@@ -1,0 +1,44 @@
+.hero-content {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.welcome {
+  letter-spacing: 4px;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.hero-content h1 {
+  font-size: 72px;
+  line-height: 90px;
+  margin: 0;
+}
+
+.divider {
+  width: 64px;
+  height: 2px;
+  background: white;
+  margin: 20px auto;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 40px;
+    line-height: 54px;
+  }
+  .welcome {
+    font-size: 16px;
+  }
+  .subtitle {
+    font-size: 14px;
+  }
+}

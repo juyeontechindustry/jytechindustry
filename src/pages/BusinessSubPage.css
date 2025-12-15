@@ -1,0 +1,124 @@
+:root {
+  --pointbar-color: #a8c2e3;
+}
+
+.business-subpage {
+  font-family: "Noto Sans KR", sans-serif;
+  background: #fff;
+  color: #333;
+  z-index: 2;
+}
+
+/* 메인 컨텐츠 */
+.business-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  padding: 175px 0;
+  background: #fff;
+}
+
+.business-card {
+  display: flex;  
+  align-items: center;
+  gap: 45px;
+  max-width: 1060px;
+  max-height: 480px;
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); /* 부드러운 그림자 */
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.businesscard-image-area img {
+  display: block;
+  width: 530px;
+  height: 480px; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.text-area {
+  position: relative; /* 버튼 위치 기준이 됨 */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  height: 100%;
+  width: 485px;
+}
+
+.text-area .category {
+  color: #695f53;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  font-weight: 500;
+}
+
+.text-area h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 10px 0 20px;
+}
+
+.text-area p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  white-space: pre-line;   /* HTML의 줄바꿈(\n)을 실제 줄바꿈으로 표시 */
+}
+
+.portfolio-btn {
+  position: absolute;
+  bottom: -60px; /* 아래쪽에서 40px 띄움 */
+  background: #0C2D52;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.3s ease;
+}
+
+.portfolio-btn:hover {
+  background: #a8c2e3;
+}
+
+/* 하단 페이지 진행 표시 */
+.business-bottom {
+  background: #5b3f25;
+  color: #cfc5ba;
+  text-align: right;
+  padding: 20px 40px;
+  position: relative;
+}
+
+.page-indicator {
+  position: absolute;
+  right: 40px;
+  top: 10px;
+  font-size: 16px;
+}
+
+.page-indicator strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+.progress-bar {
+  width: 90%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.2);
+  margin: 40px auto 10px;
+  position: relative;
+}
+
+.progress-bar .progress {
+  width: 20%;
+  height: 100%;
+  background: var(--pointbar-color);
+  transition: width 0.3s ease;
+}

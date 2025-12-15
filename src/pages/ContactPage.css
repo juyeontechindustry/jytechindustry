@@ -1,0 +1,177 @@
+.business-subpage {
+  font-family: "Noto Sans KR", sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+/* 상단 영역 */
+.business-top {
+  background: #19191f;
+  color: white;
+  text-align: center;
+  padding: 60px 20px 40px;
+  position: relative;
+}
+
+.breadcrumb {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 10px;
+}
+
+.business-top h1 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.underline {
+  width: 120px;
+  height: 2px;
+  background: #bfa57d;
+  margin: 0 auto;
+}
+
+/* 메인 컨텐츠 */
+
+
+/* 하단 페이지 진행 표시 */
+.business-bottom {
+  background: #0c2d52;
+  color: #cfc5ba;
+  text-align: right;
+  padding: 20px 40px;
+  position: relative;
+}
+
+.page-indicator {
+  position: absolute;
+  right: 40px;
+  top: 10px;
+  font-size: 16px;
+}
+
+.page-indicator strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+.progress-bar {
+  width: 90%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.2);
+  margin: 40px auto 10px;
+  position: relative;
+}
+
+.progress {
+  width: 20%;
+  height: 100%;
+  background: #bfa57d;
+  transition: width 0.3s ease;
+}
+
+.contact-section {
+  font-family: "Noto Sans KR", sans-serif;
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 40px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.contact-header h1 {
+  font-size: 32px;
+  color: #0c2d52;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.contact-header p {
+  color: #666;
+  font-size: 15px;
+}
+
+.policy-box {
+  background: #f7f7f7;
+  padding: 20px;
+  font-size: 14px;
+  color: #333;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.agree-box {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.agree-box input {
+  margin-right: 8px;
+}
+
+.agree-box span {
+  color: #d33131;
+  font-weight: 500;
+}
+
+label {
+  display: block;
+  margin-bottom: 18px;
+  font-weight: 600;
+  color: #0c2d52;
+  font-size: 15px;
+}
+
+label span {
+  color: #d33131;
+  margin-left: 4px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 6px;
+  border: 1px solid #dee1e6;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #0c2d52;
+}
+
+textarea {
+  resize: none;
+  height: 150px;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #0c2d52;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background: #104175;
+}

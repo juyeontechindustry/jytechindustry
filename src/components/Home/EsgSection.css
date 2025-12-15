@@ -1,0 +1,83 @@
+.esg-section {
+  position: relative;
+  background: url("https://www.figma.com/api/mcp/asset/c7f7e516-d7cb-4f75-9bac-89cf9bb9ae43") center/cover no-repeat;
+  height: 100%;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+.esg-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(30,60,87,0.8), rgba(10,25,47,0.95));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.esg-overlay h3 {
+  color: #6699cc;
+  letter-spacing: 4px;
+  font-size: 14px;
+  font-weight: 300;
+  margin-bottom: 10px;
+}
+
+.esg-overlay h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.esg-overlay p {
+  color: #ccc;
+  line-height: 1.6;
+  font-size: 16px;
+  margin-bottom: 60px;
+}
+
+.esg-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.esg-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 30px;
+  width: 220px;
+  backdrop-filter: blur(4px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.esg-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 15px rgba(255, 255, 255, 0.2);
+}
+
+.esg-card img {
+  width: 40px;
+  margin-bottom: 15px;
+}
+
+.esg-card h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.esg-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.esg-card li {
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.6;
+}

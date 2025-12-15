@@ -1,0 +1,20 @@
+.circle-arrow-btn {
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(12, 45, 82, 0.7); /* 남색 반투명 */
+  color: white;
+  font-size: 32px;
+  line-height: 60px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+/* 버튼 호버 효과 */
+.circle-arrow-btn:hover {
+  transform: scale(1.1);
+  background: rgba(12, 45, 82, 0.9);
+}
+
