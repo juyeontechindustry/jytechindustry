@@ -18,18 +18,13 @@ export default function Footer() {
           {/* 회사 정보 */}
           <div className="footer-info">
             <p>
-              <strong>본사</strong> 경기도 남양주시 별내중앙로 00, 000호 &nbsp;
-              <strong>TEL</strong> 031-000-0000
+              <strong>사무실</strong> 경기도 김포시 고촌읍 고송로 20, 2층 10호 &nbsp;
+              <strong>TEL</strong> 010-2271-3651
             </p>
             <p>
-              <strong>서울사무소</strong> 서울특별시 강남구 테헤란로 00, 000빌딩 0층 &nbsp;
-              <strong>TEL</strong> 02-000-0000 &nbsp;
-              <strong>FAX</strong> 02-000-0000
+              <strong>EMAIL</strong> juyeontechindustry@gmail.com
             </p>
-            <p>
-              <strong>EMAIL</strong> contact@jooyeontech.co.kr
-            </p>
-            <p>COPYRIGHT ⓒ JOOYEON TECH INDUSTRY CO., LTD. ALL RIGHTS RESERVED.</p>
+            <p>COPYRIGHT ⓒ JUYEON TECH INDUSTRY CO., LTD. ALL RIGHTS RESERVED.</p>
           </div>
         </div>
 
